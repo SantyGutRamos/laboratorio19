@@ -1,0 +1,24 @@
+body {
+    font-family: Arial;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+#result9 {
+    margin-top: 20px;
+   
+    text-align: center; 
+}
+
+#result10 {
+    margin-top: 20px;
+}
+
+#result10 div {
+    border: 1px solid #f1f1f1;
+    padding: 10px;
+    width: 150px;
+    display: inline-block;
+    margin: 5px;
+    text-align: center; 
+}
